@@ -1,0 +1,90 @@
+{
+  "company": {
+    "name": "NovaFlow Cloud",
+    "support_email": "support@novaflow.io",
+    "sales_email": "sales@novaflow.io",
+    "hr_email": "people@novaflow.io",
+    "business_hours": "Monday to Friday, 9:00 AM - 6:00 PM EST",
+    "response_sla": {
+      "enterprise": "2 business hours",
+      "pro": "1 business day",
+      "starter": "2 business days"
+    }
+  },
+  "policies": [
+    {
+      "id": "POL-REFUND-01",
+      "title": "Refund & Cancellation Policy",
+      "category": "Customer inquiry",
+      "keywords": ["refund", "cancel", "cancellation", "money back", "billing", "charge"],
+      "content": "Annual plans are eligible for a full refund within 14 days of initial purchase. Monthly plans can be canceled anytime from Billing Settings and remain active until the end of the current billing cycle without partial-month refunds. Duplicate charges are refunded in full within 3-5 business days after verification."
+    },
+    {
+      "id": "POL-SLA-02",
+      "title": "Technical Support & Escalation Policy",
+      "category": "Technical support",
+      "keywords": ["outage", "down", "error", "500", "bug", "webhook", "api", "latency", "sso"],
+      "content": "For production outages or 5xx API errors, our on-call engineering team investigates within 2 hours for Enterprise customers and 4 hours for Pro customers. Always ask for the workspace ID, timestamp (UTC), and request/correlation ID if not already provided."
+    },
+    {
+      "id": "POL-SECURITY-03",
+      "title": "Data Privacy & SOC 2 Compliance",
+      "category": "Sales inquiry",
+      "keywords": ["soc2", "soc 2", "gdpr", "security", "compliance", "nda", "dpa"],
+      "content": "NovaFlow Cloud is SOC 2 Type II certified and GDPR compliant. Our Data Processing Addendum (DPA) and latest SOC 2 report are available upon signing our mutual NDA. We never sell customer data or train public models on customer payloads."
+    },
+    {
+      "id": "POL-PRICING-04",
+      "title": "Subscription Plans & Pricing",
+      "category": "Sales inquiry",
+      "keywords": ["pricing", "price", "plan", "enterprise", "seat", "discount", "quote", "trial"],
+      "content": "Starter is $29/month (up to 5 seats), Pro is $99/month (up to 25 seats), and Enterprise pricing is custom based on seat count and SLA requirements. A 14-day free trial is available on Starter and Pro with no credit card required."
+    },
+    {
+      "id": "POL-HR-05",
+      "title": "Hiring & Interview Process",
+      "category": "HR communication",
+      "keywords": ["interview", "candidate", "resume", "application", "onboarding", "role", "offer"],
+      "content": "Our standard hiring process consists of a 30-minute recruiter screen, a 45-minute technical/role interview, and a final team conversation. Candidates receive status updates within 5 business days of each stage."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "FAQ-01",
+      "question": "How do I reset my API key?",
+      "category": "Technical support",
+      "keywords": ["api key", "token", "reset", "rotate", "credentials"],
+      "answer": "Go to Settings -> Developer -> API Keys, click 'Rotate Key', and update your environment variables. The old key remains valid for 24 hours during rotation to prevent downtime."
+    },
+    {
+      "id": "FAQ-02",
+      "question": "Can we schedule a product demo?",
+      "category": "Meeting request",
+      "keywords": ["demo", "meeting", "call", "schedule", "calendar", "walkthrough"],
+      "answer": "Yes! We offer 30-minute live product demos Tuesday through Thursday. Do not confirm a specific calendar slot unless the user's availability is explicitly provided; instead, ask for 2-3 preferred time windows and their time zone."
+    },
+    {
+      "id": "FAQ-03",
+      "question": "How do I add or remove team seats?",
+      "category": "Customer inquiry",
+      "keywords": ["seat", "user", "invite", "team", "member", "billing"],
+      "answer": "Workspace Admins can add or remove seats under Settings -> Team Members. Prorated charges or credits are automatically applied on the next invoice."
+    }
+  ],
+  "templates": [
+    {
+      "id": "TPL-APOLOGY-01",
+      "title": "Complaint Acknowledgment & Escalation",
+      "category": "Complaint",
+      "keywords": ["complaint", "unacceptable", "frustrated", "angry", "disappointed", "escalate"],
+      "template": "Thank you for bringing this to our immediate attention. I sincerely apologize for the frustration this has caused. I have escalated your case to our senior team for urgent review, and we will follow up with a concrete update within our priority SLA."
+    },
+    {
+      "id": "TPL-MEETING-02",
+      "title": "Meeting Request Follow-up",
+      "category": "Meeting request",
+      "keywords": ["meet", "call", "sync", "schedule", "availability"],
+      "template": "Thank you for reaching out! I would be glad to connect. Could you please share 2-3 time windows that work best for you along with your time zone so we can coordinate a calendar invite?"
+    }
+  ]
+}

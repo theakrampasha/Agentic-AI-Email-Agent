@@ -1,0 +1,191 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply antialiased;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.3);
+  border-radius: 9999px;
+}
+
+/* =========================================================
+   DARK CYAN MODE (matching Login Page cyber-glass aesthetic)
+   ========================================================= */
+.theme-dark-cyan {
+  background-color: #050912;
+  background-image:
+    linear-gradient(to right, rgba(34, 211, 238, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(34, 211, 238, 0.055) 1px, transparent 1px);
+  background-size: 36px 36px;
+  color: #F8FAFC;
+}
+
+.theme-dark-cyan .app-sidebar {
+  background-color: rgba(8, 13, 26, 0.94);
+  border-color: rgba(34, 211, 238, 0.16);
+  backdrop-filter: blur(16px);
+}
+
+.theme-dark-cyan .app-header {
+  background-color: rgba(8, 13, 26, 0.85);
+  border-color: rgba(34, 211, 238, 0.16);
+  backdrop-filter: blur(16px);
+}
+
+.theme-dark-cyan .bg-white {
+  background-color: rgba(11, 16, 29, 0.92) !important;
+  color: #F8FAFC !important;
+  border-color: rgba(34, 211, 238, 0.20) !important;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.45);
+}
+
+.theme-dark-cyan .bg-slate-50 {
+  background-color: rgba(15, 23, 42, 0.78) !important;
+  color: #E2E8F0 !important;
+  border-color: rgba(34, 211, 238, 0.15) !important;
+}
+
+.theme-dark-cyan .bg-slate-100 {
+  background-color: rgba(34, 211, 238, 0.10) !important;
+  color: #E2E8F0 !important;
+}
+
+.theme-dark-cyan .hover\:bg-slate-50:hover,
+.theme-dark-cyan .hover\:bg-slate-100:hover,
+.theme-dark-cyan .hover\:bg-white:hover {
+  background-color: rgba(34, 211, 238, 0.12) !important;
+  color: #F8FAFC !important;
+}
+
+.theme-dark-cyan .bg-emerald-50,
+.theme-dark-cyan .bg-emerald-100 {
+  background-color: rgba(16, 185, 129, 0.15) !important;
+  border-color: rgba(16, 185, 129, 0.35) !important;
+  color: #6EE7B7 !important;
+}
+
+.theme-dark-cyan .bg-amber-50,
+.theme-dark-cyan .bg-amber-100 {
+  background-color: rgba(245, 158, 11, 0.15) !important;
+  border-color: rgba(245, 158, 11, 0.35) !important;
+  color: #FCD34D !important;
+}
+
+.theme-dark-cyan .bg-rose-50,
+.theme-dark-cyan .bg-rose-100 {
+  background-color: rgba(244, 63, 94, 0.15) !important;
+  border-color: rgba(244, 63, 94, 0.35) !important;
+  color: #FDA4AF !important;
+}
+
+.theme-dark-cyan .bg-blue-50,
+.theme-dark-cyan .bg-blue-100 {
+  background-color: rgba(56, 189, 248, 0.15) !important;
+  border-color: rgba(56, 189, 248, 0.35) !important;
+  color: #7DD3FC !important;
+}
+
+.theme-dark-cyan .text-slate-900,
+.theme-dark-cyan .text-slate-800 {
+  color: #F8FAFC !important;
+}
+
+.theme-dark-cyan .text-slate-700,
+.theme-dark-cyan .text-slate-600,
+.theme-dark-cyan .text-slate-500,
+.theme-dark-cyan .text-slate-400 {
+  color: #94A3B8 !important;
+}
+
+.theme-dark-cyan .border-slate-200,
+.theme-dark-cyan .border-slate-100 {
+  border-color: rgba(34, 211, 238, 0.16) !important;
+}
+
+.theme-dark-cyan .divide-slate-100 > :not(:last-child) {
+  border-color: rgba(34, 211, 238, 0.12) !important;
+}
+
+.theme-dark-cyan input,
+.theme-dark-cyan select,
+.theme-dark-cyan textarea {
+  background-color: rgba(15, 23, 42, 0.9) !important;
+  color: #F8FAFC !important;
+  border-color: rgba(34, 211, 238, 0.22) !important;
+}
+
+.theme-dark-cyan input:focus,
+.theme-dark-cyan select:focus,
+.theme-dark-cyan textarea:focus {
+  border-color: #22D3EE !important;
+  outline: none;
+}
+
+.theme-dark-cyan .bg-indigo-600 {
+  background: linear-gradient(90deg, #22D3EE 0%, #A78BFA 100%) !important;
+  color: #020617 !important;
+  font-weight: 600;
+  border-color: transparent !important;
+}
+
+.theme-dark-cyan .bg-indigo-50 {
+  background-color: rgba(34, 211, 238, 0.12) !important;
+  border-color: rgba(34, 211, 238, 0.28) !important;
+  color: #CFFAFE !important;
+}
+
+.theme-dark-cyan .text-indigo-700,
+.theme-dark-cyan .text-indigo-600,
+.theme-dark-cyan .text-indigo-800 {
+  color: #22D3EE !important;
+}
+
+/* =========================================================
+   LIGHT HUCKLEBERRY GRADIENT MODE
+   ========================================================= */
+.theme-light-pink {
+  background-color: #F8F7FF;
+  color: #0F172A;
+}
+
+.theme-light-pink .app-sidebar {
+  background-color: #FFFFFF;
+  border-color: #DDD6FE;
+}
+
+.theme-light-pink .app-header {
+  background-color: #FFFFFF;
+  border-color: #DDD6FE;
+}
+
+.theme-light-pink .bg-indigo-600 {
+  background: linear-gradient(135deg, #5B21B6 0%, #8B5CF6 100%) !important;
+  color: #FFFFFF !important;
+  font-weight: 600;
+  border-color: transparent !important;
+}
+
+.theme-light-pink .text-indigo-600,
+.theme-light-pink .text-indigo-700 {
+  color: #5B21B6 !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,123 @@
+[
+  {
+    "external_id": "msg_001",
+    "thread_id": "thr_001",
+    "sender_name": "Elena Rostova",
+    "sender_email": "elena.rostova@meridianfin.com",
+    "recipient_email": "me@novaflow.io",
+    "subject": "URGENT: Production webhook 502 errors since 08:30 UTC",
+    "body": "Hi NovaFlow team,\n\nOur production billing webhooks have been failing with HTTP 502 errors since 08:30 UTC today. This is blocking invoice notifications for our Enterprise workspace (ws_meridian_992).\n\nCorrelation ID: req_8841a9c2.\n\nPlease investigate immediately and let us know the ETA for a fix.\n\nBest,\nElena Rostova\nVP of Platform, Meridian Financial",
+    "snippet": "Our production billing webhooks have been failing with HTTP 502 errors since 08:30 UTC today...",
+    "is_read": false,
+    "received_at": "2026-11-26T09:15:00Z",
+    "thread_history": [
+      {
+        "sender": "elena.rostova@meridianfin.com",
+        "timestamp": "2026-11-26T09:15:00Z",
+        "body": "Our production billing webhooks have been failing with HTTP 502 errors since 08:30 UTC today."
+      }
+    ]
+  },
+  {
+    "external_id": "msg_002",
+    "thread_id": "thr_002",
+    "sender_name": "Marcus Vance",
+    "sender_email": "mvance@apexlogistics.co",
+    "recipient_email": "me@novaflow.io",
+    "subject": "Enterprise pricing & SOC 2 Type II report request",
+    "body": "Hello,\n\nWe are evaluating NovaFlow Cloud for a 60-seat rollout in Q1. Could you share Enterprise pricing details, whether you offer a free trial, and how we can obtain your SOC 2 Type II compliance report and DPA?\n\nWe'd also love to schedule a 30-minute demo next week.\n\nThanks,\nMarcus Vance\nIT Director, Apex Logistics",
+    "snippet": "We are evaluating NovaFlow Cloud for a 60-seat rollout in Q1. Could you share Enterprise pricing...",
+    "is_read": false,
+    "received_at": "2026-11-26T08:40:00Z",
+    "thread_history": []
+  },
+  {
+    "external_id": "msg_003",
+    "thread_id": "thr_003",
+    "sender_name": "Priya Nair",
+    "sender_email": "priya.nair@brightspark.edu",
+    "recipient_email": "me@novaflow.io",
+    "subject": "Duplicate charge on our November invoice #INV-4091",
+    "body": "Hi there,\n\nI noticed we were charged twice ($99 x 2) for our Pro plan on November 24. This is really frustrating as we've had to reconcile this with our finance department twice this quarter.\n\nCould you please refund the duplicate charge as soon as possible?\n\nRegards,\nPriya Nair",
+    "snippet": "I noticed we were charged twice ($99 x 2) for our Pro plan on November 24. This is really frustrating...",
+    "is_read": false,
+    "received_at": "2026-11-25T16:20:00Z",
+    "thread_history": [
+      {
+        "sender": "priya.nair@brightspark.edu",
+        "timestamp": "2026-11-24T14:00:00Z",
+        "body": "Hi, I saw a pending duplicate charge on our card. Waiting to see if it clears."
+      },
+      {
+        "sender": "priya.nair@brightspark.edu",
+        "timestamp": "2026-11-25T16:20:00Z",
+        "body": "Both charges posted today ($99 x 2) on invoice #INV-4091."
+      }
+    ]
+  },
+  {
+    "external_id": "msg_004",
+    "thread_id": "thr_004",
+    "sender_name": "Daniel Kim",
+    "sender_email": "daniel.kim@talentbridge.io",
+    "recipient_email": "me@novaflow.io",
+    "subject": "Follow-up: Senior Backend Engineer candidate availability",
+    "body": "Hi,\n\nFollowing up on our recruiter screen with Jordan Lee for the Senior Backend Engineer role. Could you confirm what the next steps in the interview process look like and when Jordan can expect an update?\n\nBest,\nDaniel Kim",
+    "snippet": "Following up on our recruiter screen with Jordan Lee for the Senior Backend Engineer role...",
+    "is_read": true,
+    "received_at": "2026-11-25T11:05:00Z",
+    "thread_history": []
+  },
+  {
+    "external_id": "msg_005",
+    "thread_id": "thr_005",
+    "sender_name": "Sophia Chen",
+    "sender_email": "schen@northstarlabs.ai",
+    "recipient_email": "me@novaflow.io",
+    "subject": "Quick question: Rotating API keys without downtime",
+    "body": "Hey team,\n\nWe need to rotate our production API key this Friday. Will our existing key stop working immediately, or is there a grace period?\n\nThanks!\nSophia",
+    "snippet": "We need to rotate our production API key this Friday. Will our existing key stop working immediately...",
+    "is_read": false,
+    "received_at": "2026-11-25T09:50:00Z",
+    "thread_history": []
+  },
+  {
+    "external_id": "msg_006",
+    "thread_id": "thr_006",
+    "sender_name": "Liam O'Connor",
+    "sender_email": "liam@cloudpulse.dev",
+    "recipient_email": "me@novaflow.io",
+    "subject": "Partnership sync next Tuesday?",
+    "body": "Hi,\n\nWould love to hop on a quick 20-minute call next Tuesday or Wednesday to discuss a potential integration between CloudPulse and NovaFlow. Let me know what times work for you!\n\nCheers,\nLiam",
+    "snippet": "Would love to hop on a quick 20-minute call next Tuesday or Wednesday to discuss a potential integration...",
+    "is_read": true,
+    "received_at": "2026-11-24T17:30:00Z",
+    "thread_history": []
+  },
+  {
+    "external_id": "msg_007",
+    "thread_id": "thr_007",
+    "sender_name": "CloudSummit Weekly",
+    "sender_email": "newsletter@cloudsummit.org",
+    "recipient_email": "me@novaflow.io",
+    "subject": "50% Off Early Bird Tickets for CloudSummit 2027!",
+    "body": "Don't miss out! Register before Friday to lock in 50% off early bird passes for CloudSummit 2027 in Austin. Click here to claim your discount.",
+    "snippet": "Don't miss out! Register before Friday to lock in 50% off early bird passes for CloudSummit 2027...",
+    "is_read": true,
+    "received_at": "2026-11-24T07:00:00Z",
+    "thread_history": []
+  },
+  {
+    "external_id": "msg_008",
+    "thread_id": "thr_008",
+    "sender_name": "Hannah Abbott",
+    "sender_email": "habbott@greenleaf.org",
+    "recipient_email": "me@novaflow.io",
+    "subject": "How do I add 3 more team seats to our Starter plan?",
+    "body": "Hello,\n\nWe recently hired three new team members and need to add them to our NovaFlow Starter workspace. Where can I add seats, and how does billing work for mid-cycle additions?\n\nThank you,\nHannah Abbott",
+    "snippet": "We recently hired three new team members and need to add them to our NovaFlow Starter workspace...",
+    "is_read": false,
+    "received_at": "2026-11-23T15:12:00Z",
+    "thread_history": []
+  }
+]
